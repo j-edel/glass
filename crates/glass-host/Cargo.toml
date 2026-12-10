@@ -40,7 +40,7 @@ hyper-util = { version = "0.1.21", features = ["tokio"] }
 rtc = { version = "0.21.1", default-features = false }
 ldap3 = { version = "0.12.1", default-features = false, features = ["tls-rustls-ring"] }
 png = "0.17"
-zip = { version = "7", default-features = false, features = ["deflate-flate2-zlib-rs"] }
+zip = { version = "9", default-features = false, features = ["deflate-flate2-zlib-rs"] }
 mdns-sd = "0.21.7"
 if-addrs = "0.15.0"
 
