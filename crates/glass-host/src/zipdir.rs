@@ -187,7 +187,7 @@ mod tests {
     }
 
     fn names(z: &zip::ZipArchive<std::io::Cursor<Vec<u8>>>) -> Vec<String> {
-        let mut v: Vec<String> = z.file_names().map(str::to_string).collect();
+        let mut v: Vec<String> = z.file_names().map(|name| name.unwrap().into_owned()).collect();
         v.sort();
         v
     }
